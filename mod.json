@@ -1,0 +1,41 @@
+{
+  "geode": "v4.6.3",
+  "id": "dopamine.shakedrop",
+  "name": "ShakeDrop",
+  "version": "v0.1.0",
+  "developer": "Dopamine",
+  "description": "Shake your iPhone to make Geometry Dash menu elements tumble.",
+  "tags": [
+    "interface"
+  ],
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Enable ShakeDrop",
+      "description": "Enable motion-triggered interface physics.",
+      "default": true
+    },
+    "sensitivity": {
+      "type": "slider",
+      "name": "Shake sensitivity",
+      "description": "Higher values require a stronger shake.",
+      "default": 0.65,
+      "min": 0.15,
+      "max": 1.5
+    },
+    "gravity": {
+      "type": "slider",
+      "name": "Gravity",
+      "default": 1.0,
+      "min": 0.2,
+      "max": 2.0
+    },
+    "bounce": {
+      "type": "slider",
+      "name": "Bounce",
+      "default": 0.65,
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}
